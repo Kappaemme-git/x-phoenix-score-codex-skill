@@ -1,0 +1,43 @@
+{
+  "name": "x-phoenix-score-codex-skill",
+  "version": "0.1.0",
+  "description": "Codex skill for scoring and improving X posts with Phoenix-style engagement weights.",
+  "type": "module",
+  "bin": {
+    "x-phoenix-score-codex-skill": "./bin/install.js",
+    "install-x-phoenix-score": "./bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "skill/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "install-skill": "node ./bin/install.js",
+    "test": "node --check ./bin/install.js && python3 -m py_compile ./skill/x-phoenix-score/scripts/score_x_post.py",
+    "pack:dry": "npm pack --dry-run"
+  },
+  "keywords": [
+    "codex",
+    "codex-skill",
+    "x",
+    "twitter",
+    "phoenix",
+    "tweet-score",
+    "engagement"
+  ],
+  "author": "Kappaemme-git",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kappaemme-git/x-phoenix-score-codex-skill.git"
+  },
+  "homepage": "https://github.com/Kappaemme-git/x-phoenix-score-codex-skill#readme",
+  "bugs": {
+    "url": "https://github.com/Kappaemme-git/x-phoenix-score-codex-skill/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
