@@ -86,6 +86,7 @@ Negative signals reduce distribution: Not Interested, Mute, Block, and Report.
 
 - Do not say the score is exact.
 - Distinguish predicted probabilities from visible live engagement counts.
+- Treat TweetClaw or OpenClaw source notes as context for the report, not as ranking-model input.
 - Explain the largest weighted positives and negatives first.
 - Suggest edits that preserve meaning before proposing aggressive hooks.
 - For comparison tasks, score each version and then choose based on the user's goal: replies, reposts, bookmarks, or low-risk professional reach.
