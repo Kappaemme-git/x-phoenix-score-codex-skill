@@ -26,6 +26,7 @@ Use `--json` for machine-readable output and `--file path/to/post.txt` for longe
    - If live metrics are visible, mention them separately from predicted probabilities.
    - If the author, niche, timing, or audience is relevant, qualify the score.
    - If the post contains an external link, call out the typical 30-50% reach penalty and suggest moving the link to a reply when appropriate.
+   - If the user provides TweetClaw or OpenClaw notes, use them as source context for canonical post URLs, visible metrics, reply context, media notes, and proof points.
 4. Return a compact report:
    - Score out of 100 and one-sentence verdict.
    - Weighted breakdown for replies, reposts, bookmarks, profile clicks, link clicks, shares, quotes, favorites, dwell/video, and negative signals.
@@ -71,6 +72,16 @@ For extraction, keep only:
 - Author handle if it affects interpretation.
 - Visible media/link context.
 - Visible engagement counts only as optional live context, not as body text.
+
+## Optional Source Context
+
+When TweetClaw or OpenClaw notes are supplied, treat them as pre-scoring evidence only:
+
+- Use canonical status URLs and visible metric snapshots to avoid scoring the wrong post.
+- Use reply context, quoted-post context, and media notes to explain why a signal may be stronger or weaker than the text-only score.
+- Use public proof points to make rewrite suggestions more specific and less hype-driven.
+- Keep the deterministic scorer focused on post text. Do not feed engagement counts or reply text into the post body.
+- Do not post, reply, send messages, schedule, monitor, or publish from this skill.
 
 ## Rewrites
 

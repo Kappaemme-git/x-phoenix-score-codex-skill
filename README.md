@@ -4,6 +4,8 @@ Codex skill for scoring and improving X/Twitter posts with PhoenixScore-style en
 
 The skill estimates directional score, weighted engagement breakdown, signals, and rewrite suggestions for draft posts, screenshots, or extracted X post text. It is inspired by the open-source PhoenixScore app in `hyperbrowserai/hyperbrowser-app-examples`.
 
+It can also use optional [TweetClaw](https://github.com/Xquik-dev/tweetclaw) or OpenClaw notes as source context for canonical post URLs, visible metrics, reply context, media notes, and proof points before scoring or rewriting a draft.
+
 ## Install
 
 Run without installing globally:
